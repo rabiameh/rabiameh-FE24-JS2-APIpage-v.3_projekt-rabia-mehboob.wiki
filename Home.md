@@ -50,8 +50,8 @@ Our goal is to provide developers with a seamless experience by offering robust,
 
 ## 🔗 Useful Links
 
-- 📂 [GitHub Repository](https://github.com/yourusername/api-page-v3)  
-- 🚀 [Live Demo](https://yourdeploymentlink.com)  
+- 📂 [GitHub Repository](https://github.com/rabiameh/rabiameh-FE24-JS2-APIpage-v.3_projekt-rabia-mehboob)  
+
 
 ---
 
